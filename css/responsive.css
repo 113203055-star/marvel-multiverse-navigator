@@ -2,3 +2,45 @@
 @media(max-width:700px){:root{--gutter:16px}.site-header nav{gap:16px}.header-inner{gap:15px;flex-wrap:wrap;padding-top:15px;padding-bottom:8px}.brand-mark{width:29px;height:29px}.brand{font-size:12px}.site-header nav{width:100%;justify-content:space-between}.site-header nav a{font-size:13px}.hero{margin-top:14px;min-height:0}.hero-inner{min-height:400px;padding:27px 20px;align-items:end}.hero-copy{width:100%}.hero-visual{inset:0;opacity:.7;mask-image:linear-gradient(#000 0%,#0008 55%,transparent 90%)}.hero-visual:after{background:linear-gradient(90deg,#0e1723d9,transparent 75%)}.planet-core{width:40%;left:68%;top:32%}.orbit{left:68%;top:32%}.hero h1{font-size:clamp(37px,9vw,62px)}.hero-sub{font-size:15px;margin:16px 0}.stats .stat{padding:10px 12px;display:flex;flex-direction:column;gap:0}.stat strong{font-size:24px}.stat span{font-size:11px}.section{margin-top:32px}.section-heading{align-items:start}.section-heading h2{font-size:23px}.section-heading p{font-size:13px}.text-link{font-size:13px}.media-grid,.universe-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.media-card{min-height:120px}.media-card h3{font-size:17px}.card-content{padding:12px}.card-content h3{font-size:16px}.card-content .summary{font-size:12px}.cover{min-height:90px}.cover-number{font-size:32px}.cover-label{font-size:10px}.card-footer{font-size:11px}.detail-hero,.detail-grid,.about-grid{grid-template-columns:1fr}.detail-hero .cover{min-height:220px;order:-1}.detail-copy{padding:20px}.detail-copy h2{font-size:22px}.detail-grid{gap:13px}.info-panel{padding:18px}.relation-grid{grid-template-columns:1fr}.page-heading{padding:25px 0 19px}.page-heading h1{font-size:35px}.search-panel{padding:13px}.filter-button{padding:7px 10px;font-size:13px}.search-box{min-height:48px}.search-box button{padding:10px 13px;gap:8px}.search-box input{padding:10px 11px;font-size:14px}.demo-panel{padding:17px;flex-wrap:wrap}.footer-inner{flex-direction:column;gap:10px}.screenshots{grid-template-columns:1fr 1fr}.container{padding-bottom:40px}}
 @media(max-width:360px){.universe-grid{grid-template-columns:1fr}.media-grid{grid-template-columns:1fr 1fr}.hero h1{font-size:33px}.hero-inner{padding:22px 14px}.process-list,.screenshots{grid-template-columns:1fr}.stat strong{font-size:20px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* Final readability and layout refinements — no data or feature changes. */
+:root{--muted:#b8c5d4}
+.card-content .summary{font-size:15px;line-height:1.65;-webkit-line-clamp:3}
+.card-content .en-name,.card-footer{font-size:13px}
+.card-content h3,.cover-number{overflow-wrap:anywhere}
+.relation-wrap{min-width:0;display:flex;flex-direction:column}
+.relation-card{display:flex;flex-direction:column;align-items:flex-start;flex:1;min-width:0}
+.relation-card p{font-size:14px;line-height:1.75}
+.relation-arrow{font-size:14px;margin-top:auto;padding-top:7px}
+.relation-evidence,.source-list small,.meta-item dt{font-size:13px}
+.source-list p,.verification-note{font-size:14px}
+.english-heading{color:var(--muted)}
+@media(min-width:701px){
+  .explore-page .page-heading{padding:26px 0 18px}
+  .explore-page .page-heading h1{margin:9px 0 8px}
+  .explore-page .search-panel{padding:16px 20px;margin-bottom:16px}
+  .explore-page .filters{margin-top:12px}
+  .explore-page .results-bar{margin-top:12px;padding-top:10px}
+}
+@media(max-width:700px){
+  .card-content .summary{font-size:14px}
+  .card-content .en-name,.card-footer{font-size:12px}
+  .filter-button,.subtle-button{min-height:40px}
+  .site-header nav a{min-height:44px}
+  .detail-hero .cover-number{font-size:clamp(36px,10vw,64px)}
+}
+@media(max-width:480px){
+  .universe-grid{grid-template-columns:minmax(0,1fr);gap:14px}
+  .cover{aspect-ratio:16/7}
+  .cover-number{font-size:clamp(32px,10vw,48px)}
+  .card-content{padding:15px;gap:7px}
+  .card-content h3{font-size:18px}
+  .card-content .summary{font-size:15px}
+  .hero h1{font-size:clamp(27px,8.8vw,42px)}
+  .section-heading{gap:8px}
+  .section-heading .text-link{flex-shrink:0}
+  .search-box input{min-width:0}
+  .relation-evidence{padding:12px}
+  .relation-card{padding:16px}
+  .demo-panel{gap:14px}
+}
