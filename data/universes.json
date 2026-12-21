@@ -1,0 +1,464 @@
+[
+  {
+    "id": "comics-earth-616",
+    "designations": [
+      {
+        "value": "Earth-616",
+        "kind": "official",
+        "source_ids": [
+          "marvel-earth616",
+          "comicbook-ultimate"
+        ]
+      }
+    ],
+    "name_zh": "漫威漫畫主宇宙",
+    "name_en": "Main Marvel Universe",
+    "media": "comics",
+    "summary": "漫威長期連載作品的主要漫畫世界。蜘蛛人、驚奇四超人等英雄共享歷史，但其故事並不等同於同樣使用 616 編號的漫威電影宇宙。2015 年的秘密戰爭將它與原終極宇宙的命運交織在一起。",
+    "sources": [
+      {
+        "id": "marvel-earth616",
+        "title": "Marvel Comics — Ghost-Spider",
+        "tier": "S",
+        "citation": "官方閱讀清單：Ghost-Spider (2019) #1，描述 Earth-65 與 Earth-616。",
+        "url": "https://share.marvel.com/comics/discover/1029/ghost-spider",
+        "accessed_at": "2026-12-19"
+      },
+      {
+        "id": "comicbook-ultimate",
+        "title": "ComicBook.com — Marvel's New Ultimate Universe, Explained: Reading Guide",
+        "tier": "B",
+        "citation": "Cameron Bonomolo，2024；原 Ultimate、Secret Wars、Ultimate Invasion 及新系列介紹。",
+        "url": "https://comicbook.com/comics/news/marvel-ultimate-universe-explained-reading-list-ultimate-spider-man/",
+        "accessed_at": "2026-12-19"
+      },
+      {
+        "id": "marvel-secret-wars",
+        "title": "Marvel Comics — Secret Wars",
+        "tier": "S",
+        "citation": "官方閱讀清單：Secret Wars (2015) #1–9；主宇宙與 Ultimate 宇宙碰撞。",
+        "url": "https://share.marvel.com/comics/discover/508/secret-wars",
+        "accessed_at": "2026-12-19"
+      },
+      {
+        "id": "marvel-spider-man",
+        "title": "Marvel Comics — Start Here: Spider-Man",
+        "tier": "S",
+        "citation": "官方閱讀清單：The Amazing Spider-Man (1963) #1、Ultimate Spider-Man (2000) #1。",
+        "url": "https://share.marvel.com/comics/discover/1130/start-here-spider-man",
+        "accessed_at": "2026-12-19"
+      },
+      {
+        "id": "comicbook-characters",
+        "title": "ComicBook.com — Who's Who in Marvel's New Ultimate Universe",
+        "tier": "B",
+        "citation": "Cameron Bonomolo，2024-01-09；Ultimate Invasion #1 中的 Earth-616 Illuminati 及新宇宙角色。",
+        "url": "https://comicbook.com/comics/news/marvel-ultimate-universe-characters-earth-6160-explained/",
+        "accessed_at": "2026-12-19"
+      }
+    ],
+    "aliases": [
+      "616",
+      "主世界",
+      "Prime Marvel Universe",
+      "蜘蛛人",
+      "彼得帕克",
+      "驚奇四超人",
+      "秘密戰爭"
+    ],
+    "characters": [
+      "Spider-Man (Peter Parker)",
+      "Mister Fantastic (Reed Richards)",
+      "Iron Man (Tony Stark)",
+      "Doctor Strange",
+      "Black Panther"
+    ],
+    "events": [
+      "Secret Wars (2015)",
+      "Ultimate Invasion (2023)"
+    ],
+    "works": [
+      "The Amazing Spider-Man (1963) #1",
+      "Secret Wars (2015) #1–9",
+      "Ultimate Invasion (2023) #1–4"
+    ],
+    "verification": {
+      "status": "verified",
+      "note": "已依所列網頁進行關鍵資訊核對；尚待使用者人工覆核。"
+    },
+    "updated_at": "2026-12-19"
+  },
+  {
+    "id": "comics-earth-1610",
+    "designations": [
+      {
+        "value": "Earth-1610",
+        "kind": "common",
+        "source_ids": [
+          "comicbook-ultimate"
+        ],
+        "note": "此處指原版漫畫 Ultimate Universe，不是同名動畫電影世界。"
+      }
+    ],
+    "name_zh": "原終極宇宙",
+    "name_en": "Original Ultimate Universe",
+    "media": "comics",
+    "summary": "2000 年開始發展的另一條漫畫連續性，重新詮釋熟悉的漫威英雄。Miles Morales 在此接下蜘蛛人的身分，Reed Richards 後來成為 Maker。該宇宙與漫畫主宇宙在 2015 年秘密戰爭中發生重大交會。",
+    "sources": [
+      {
+        "id": "comicbook-ultimate",
+        "title": "ComicBook.com — Marvel's New Ultimate Universe, Explained: Reading Guide",
+        "tier": "B",
+        "citation": "Cameron Bonomolo，2024；原 Ultimate、Secret Wars、Ultimate Invasion 及新系列介紹。",
+        "url": "https://comicbook.com/comics/news/marvel-ultimate-universe-explained-reading-list-ultimate-spider-man/",
+        "accessed_at": "2026-12-19"
+      },
+      {
+        "id": "marvel-spider-man",
+        "title": "Marvel Comics — Start Here: Spider-Man",
+        "tier": "S",
+        "citation": "官方閱讀清單：The Amazing Spider-Man (1963) #1、Ultimate Spider-Man (2000) #1。",
+        "url": "https://share.marvel.com/comics/discover/1130/start-here-spider-man",
+        "accessed_at": "2026-12-19"
+      },
+      {
+        "id": "marvel-miles",
+        "title": "Marvel Comics — Hispanic and Latin American Heritage Month",
+        "tier": "S",
+        "citation": "官方閱讀清單：Ultimate Spider-Man (2011) #1，Miles Morales 的個人連載。",
+        "url": "https://share.marvel.com/comics/discover/1459/hispanic-and-latin-american-heritage-month",
+        "accessed_at": "2026-12-19"
+      },
+      {
+        "id": "marvel-secret-wars",
+        "title": "Marvel Comics — Secret Wars",
+        "tier": "S",
+        "citation": "官方閱讀清單：Secret Wars (2015) #1–9；主宇宙與 Ultimate 宇宙碰撞。",
+        "url": "https://share.marvel.com/comics/discover/508/secret-wars",
+        "accessed_at": "2026-12-19"
+      }
+    ],
+    "aliases": [
+      "1610",
+      "Ultimate Marvel",
+      "終極漫威",
+      "終極宇宙",
+      "蜘蛛人",
+      "邁爾斯莫拉雷斯",
+      "秘密戰爭",
+      "造物主"
+    ],
+    "characters": [
+      "Spider-Man (Peter Parker)",
+      "Spider-Man (Miles Morales)",
+      "Maker (Reed Richards)"
+    ],
+    "events": [
+      "Ultimatum",
+      "Secret Wars (2015)"
+    ],
+    "works": [
+      "Ultimate Spider-Man (2000) #1",
+      "Ultimate Spider-Man (2011) #1",
+      "Secret Wars (2015) #1–9"
+    ],
+    "verification": {
+      "status": "verified",
+      "note": "已依所列網頁進行關鍵資訊核對；尚待使用者人工覆核。"
+    },
+    "updated_at": "2026-12-19",
+    "first_appearance": {
+      "title": "Ultimate Spider-Man #1",
+      "year": 2000,
+      "source_ids": [
+        "marvel-spider-man",
+        "comicbook-ultimate"
+      ],
+      "note": "原 Ultimate 漫畫系列的起點，不表示宇宙編號在這一期首次命名。"
+    }
+  },
+  {
+    "id": "comics-earth-6160",
+    "designations": [
+      {
+        "value": "Earth-6160",
+        "kind": "common",
+        "source_ids": [
+          "prh-ultimate",
+          "comicbook-ultimate"
+        ],
+        "note": "經銷目錄及專業媒體使用此編號；未逐頁核對原作首次命名。"
+      }
+    ],
+    "name_zh": "新終極宇宙",
+    "name_en": "New Ultimate Universe",
+    "media": "comics",
+    "summary": "由 2023 年 Ultimate Invasion 開展的新世界。來自原終極宇宙的 Maker 改動這個世界的歷史，阻止許多英雄按照原先的命運誕生。新系列中的 Peter Parker 成年後才成為蜘蛛人，其他英雄也有不同發展。",
+    "sources": [
+      {
+        "id": "comicbook-ultimate",
+        "title": "ComicBook.com — Marvel's New Ultimate Universe, Explained: Reading Guide",
+        "tier": "B",
+        "citation": "Cameron Bonomolo，2024；原 Ultimate、Secret Wars、Ultimate Invasion 及新系列介紹。",
+        "url": "https://comicbook.com/comics/news/marvel-ultimate-universe-explained-reading-list-ultimate-spider-man/",
+        "accessed_at": "2026-12-19"
+      },
+      {
+        "id": "prh-ultimate",
+        "title": "Penguin Random House Comics Retail — Marvel",
+        "tier": "B",
+        "citation": "Marvel 漫畫經銷目錄：Explore Marvel's New Ultimate Universe（明記 Earth-6160）。",
+        "url": "https://prhcomics.com/marvel/",
+        "accessed_at": "2026-12-19"
+      },
+      {
+        "id": "marvel-new-ultimate",
+        "title": "Marvel Comics — The New Ultimate Universe: Year 2",
+        "tier": "S",
+        "citation": "官方閱讀清單：新 Ultimate 宇宙、Maker、Spider-Man、Black Panther、X-Men。",
+        "url": "https://share.marvel.com/comics/discover/2480/the-new-ultimate-universe-year-2",
+        "accessed_at": "2026-12-19"
+      },
+      {
+        "id": "comicbook-characters",
+        "title": "ComicBook.com — Who's Who in Marvel's New Ultimate Universe",
+        "tier": "B",
+        "citation": "Cameron Bonomolo，2024-01-09；Ultimate Invasion #1 中的 Earth-616 Illuminati 及新宇宙角色。",
+        "url": "https://comicbook.com/comics/news/marvel-ultimate-universe-characters-earth-6160-explained/",
+        "accessed_at": "2026-12-19"
+      }
+    ],
+    "aliases": [
+      "6160",
+      "Ultimate Universe",
+      "Ultimate 2.0",
+      "新終極",
+      "蜘蛛人",
+      "黑豹",
+      "X戰警",
+      "造物主",
+      "彼得帕克"
+    ],
+    "characters": [
+      "Maker (Reed Richards)",
+      "Spider-Man (Peter Parker)",
+      "Black Panther",
+      "Iron Lad (Tony Stark)",
+      "Doctor Doom"
+    ],
+    "events": [
+      "Maker 干預歷史",
+      "Ultimate Invasion (2023)"
+    ],
+    "works": [
+      "Ultimate Invasion (2023) #1–4",
+      "Ultimate Universe (2023) #1",
+      "Ultimate Spider-Man (2024) #1",
+      "Ultimate Black Panther (2024) #1",
+      "Ultimate X-Men (2024) #1",
+      "The Ultimates (2024)"
+    ],
+    "verification": {
+      "status": "verified",
+      "note": "已依所列網頁進行關鍵資訊核對；尚待使用者人工覆核。"
+    },
+    "updated_at": "2026-12-19",
+    "first_appearance": {
+      "title": "Ultimate Invasion #1",
+      "year": 2023,
+      "source_ids": [
+        "comicbook-ultimate"
+      ],
+      "note": "據閱讀指南，此期開展 Earth-6160 相關故事；尚未逐頁驗證首次命名。"
+    }
+  },
+  {
+    "id": "mcu-main",
+    "designations": [
+      {
+        "value": "Earth-616",
+        "kind": "official",
+        "source_ids": [
+          "slashfilm-mcu-number"
+        ],
+        "note": "《奇異博士2：失控多重宇宙》中使用，依媒體轉述原片對白。"
+      },
+      {
+        "value": "Earth-199999",
+        "kind": "other",
+        "source_ids": [
+          "slashfilm-mcu-number"
+        ],
+        "note": "2008 年 Marvel 官方手冊曾使用此編號；本次依媒體轉述，未直接查閱手冊原頁。"
+      }
+    ],
+    "name_zh": "漫威電影宇宙主宇宙",
+    "name_en": "Marvel Cinematic Universe",
+    "media": "mcu",
+    "summary": "始於 2008 年《鋼鐵人》的真人影視共享世界，不同英雄的故事透過共同連續性串聯。電影《蜘蛛人：無家日》展示其與其他真人蜘蛛人系列的交會。此條目只指 MCU 主宇宙，不將所有 MCU 平行宇宙混為一筆。",
+    "sources": [
+      {
+        "id": "disney-investor-2011",
+        "title": "The Walt Disney Company — 2011 Investor Conference",
+        "tier": "S",
+        "citation": "2011-02-17，Kevin Feige 發言，逐字稿第19頁：Iron Man (2008) 與共用電影宇宙。",
+        "url": "https://thewaltdisneycompany.com/app/uploads/ir/2011/events/ic/2011_Investor_Conference_Transcript_FINAL.pdf#page=19",
+        "accessed_at": "2026-12-19"
+      },
+      {
+        "id": "slashfilm-mcu-number",
+        "title": "SlashFilm — Doctor Strange In The Multiverse Of Madness Finally Gives The MCU An Official Designation",
+        "tier": "B",
+        "citation": "2022；轉述 Doctor Strange in the Multiverse of Madness (2022) 對白及 Official Handbook of the Marvel Universe A to Z Vol. 5 (2008) 的編號。",
+        "url": "https://www.slashfilm.com/855101/doctor-strange-in-the-multiverse-of-madness-finally-gives-the-mcu-an-official-designation/",
+        "accessed_at": "2026-12-19"
+      },
+      {
+        "id": "sony-no-way-home",
+        "title": "Sony Pictures — Spider-Man: No Way Home (2021)",
+        "tier": "S",
+        "citation": "官方電影資料：MCU Peter Parker、跨宇宙角色及三個真人電影系列交會。",
+        "url": "https://www.sonypictures.com/movies/spidermannowayhome",
+        "accessed_at": "2026-12-19"
+      }
+    ],
+    "aliases": [
+      "MCU",
+      "199999",
+      "鋼鐵人",
+      "東尼史塔克",
+      "蜘蛛人",
+      "奇異博士",
+      "復仇者聯盟",
+      "無家日"
+    ],
+    "characters": [
+      "Iron Man (Tony Stark)",
+      "Nick Fury",
+      "Spider-Man (Peter Parker)",
+      "Doctor Strange"
+    ],
+    "events": [
+      "Spider-Man: No Way Home (2021) 跨宇宙事件"
+    ],
+    "works": [
+      "Iron Man (2008)",
+      "The Incredible Hulk (2008)",
+      "Spider-Man: Homecoming (2017)",
+      "Spider-Man: No Way Home (2021)",
+      "Doctor Strange in the Multiverse of Madness (2022)"
+    ],
+    "verification": {
+      "status": "disputed",
+      "note": "Earth-616 與 Earth-199999 分別見電影對白和較早手冊的媒體轉述；不選定唯一編號，也不把 MCU 與漫畫 Earth-616 合併。尚待人工覆核手冊。"
+    },
+    "updated_at": "2026-12-19",
+    "first_appearance": {
+      "title": "Iron Man",
+      "year": 2008,
+      "source_ids": [
+        "disney-investor-2011"
+      ],
+      "note": "MCU 電影發行起點。"
+    }
+  },
+  {
+    "id": "films-earth-96283",
+    "designations": [
+      {
+        "value": "Earth-96283",
+        "kind": "common",
+        "source_ids": [
+          "the-direct-raimi",
+          "cmro-raimi"
+        ],
+        "note": "媒體及專門索引均使用此編號；未核對官方手冊原頁，不宣稱電影內確認。"
+      }
+    ],
+    "name_zh": "山姆雷米蜘蛛人宇宙",
+    "name_en": "Sam Raimi Spider-Man Universe",
+    "media": "films",
+    "summary": "Sam Raimi 執導、Tobey Maguire 主演的真人蜘蛛人三部曲所處世界。故事聚焦 Peter Parker 在英雄責任、親友關係及個人生活間的選擇，主要反派包括綠惡魔與八爪博士。其角色後來在《蜘蛛人：無家日》中與 MCU 交會。",
+    "sources": [
+      {
+        "id": "sony-spider-man",
+        "title": "Sony Pictures — Spider-Man (2002)",
+        "tier": "S",
+        "citation": "官方電影資料、導演、角色、三部曲及漫畫改編資訊。",
+        "url": "https://www.sonypictures.com/movies/spiderman",
+        "accessed_at": "2026-12-19"
+      },
+      {
+        "id": "sony-spider-man-2",
+        "title": "Sony Pictures — Spider-Man 2 (2004)",
+        "tier": "S",
+        "citation": "官方電影資料：Otto Octavius、Peter Parker 及與前後集的關係。",
+        "url": "https://www.sonypictures.com/movies/spiderman2",
+        "accessed_at": "2026-12-19"
+      },
+      {
+        "id": "sony-no-way-home",
+        "title": "Sony Pictures — Spider-Man: No Way Home (2021)",
+        "tier": "S",
+        "citation": "官方電影資料：MCU Peter Parker、跨宇宙角色及三個真人電影系列交會。",
+        "url": "https://www.sonypictures.com/movies/spidermannowayhome",
+        "accessed_at": "2026-12-19"
+      },
+      {
+        "id": "the-direct-raimi",
+        "title": "The Direct — Marvel Officially Debuts 15th Major Cinematic Spider-Man Universe",
+        "tier": "B",
+        "citation": "Sam Raimi's Spider-Man Universe (Earth-96283) 段落；三部曲及 No Way Home。",
+        "url": "https://thedirect.com/article/marvel-cinematic-spider-man-universes",
+        "accessed_at": "2026-12-19"
+      },
+      {
+        "id": "cmro-raimi",
+        "title": "Complete Marvel Reading Order — Earth-96283",
+        "tier": "A",
+        "citation": "以 Earth-96283 標記 Raimi 三部曲及相關電影改編漫畫。",
+        "url": "https://marvelreading.com/universe/earth-96283",
+        "accessed_at": "2026-12-19"
+      }
+    ],
+    "aliases": [
+      "96283",
+      "Raimiverse",
+      "Tobey Maguire",
+      "陶比麥奎爾",
+      "山姆雷米",
+      "蜘蛛人",
+      "綠惡魔",
+      "八爪博士",
+      "無家日"
+    ],
+    "characters": [
+      "Spider-Man (Peter Parker)",
+      "Mary Jane Watson",
+      "Green Goblin (Norman Osborn)",
+      "Doctor Octopus (Otto Octavius)",
+      "Harry Osborn"
+    ],
+    "events": [
+      "Spider-Man: No Way Home (2021) 跨宇宙事件"
+    ],
+    "works": [
+      "Spider-Man (2002)",
+      "Spider-Man 2 (2004)",
+      "Spider-Man 3 (2007)"
+    ],
+    "verification": {
+      "status": "verified",
+      "note": "已依所列網頁進行關鍵資訊核對；尚待使用者人工覆核。"
+    },
+    "updated_at": "2026-12-19",
+    "first_appearance": {
+      "title": "Spider-Man",
+      "year": 2002,
+      "source_ids": [
+        "sony-spider-man"
+      ],
+      "note": "真人電影三部曲的第一部。"
+    }
+  }
+]

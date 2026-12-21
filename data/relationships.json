@@ -1,0 +1,176 @@
+[
+  {
+    "id": "rel-616-1610-secret-wars",
+    "source_universe_id": "comics-earth-616",
+    "target_universe_id": "comics-earth-1610",
+    "type": "event",
+    "direction": "undirected",
+    "description": "2015 年《Secret Wars》以主宇宙與原 Ultimate 宇宙的碰撞為核心，兩個世界的危機共同推動故事。",
+    "sources": [
+      {
+        "id": "marvel-secret-wars",
+        "title": "Marvel Comics — Secret Wars",
+        "tier": "S",
+        "citation": "官方閱讀清單：Secret Wars (2015) #1–9；主宇宙與 Ultimate 宇宙碰撞。",
+        "url": "https://share.marvel.com/comics/discover/508/secret-wars",
+        "accessed_at": "2026-12-19"
+      },
+      {
+        "id": "comicbook-ultimate",
+        "title": "ComicBook.com — Marvel's New Ultimate Universe, Explained: Reading Guide",
+        "tier": "B",
+        "citation": "Cameron Bonomolo，2024；原 Ultimate、Secret Wars、Ultimate Invasion 及新系列介紹。",
+        "url": "https://comicbook.com/comics/news/marvel-ultimate-universe-explained-reading-list-ultimate-spider-man/",
+        "accessed_at": "2026-12-19"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "note": "已依來源網頁核對；待使用者人工覆核。"
+    }
+  },
+  {
+    "id": "rel-1610-6160-maker",
+    "source_universe_id": "comics-earth-1610",
+    "target_universe_id": "comics-earth-6160",
+    "type": "character",
+    "direction": "directed",
+    "description": "原終極宇宙的 Reed Richards 成為 Maker，後來到另一個世界 Earth-6160 改寫歷史，促成新終極宇宙的故事。",
+    "sources": [
+      {
+        "id": "comicbook-ultimate",
+        "title": "ComicBook.com — Marvel's New Ultimate Universe, Explained: Reading Guide",
+        "tier": "B",
+        "citation": "Cameron Bonomolo，2024；原 Ultimate、Secret Wars、Ultimate Invasion 及新系列介紹。",
+        "url": "https://comicbook.com/comics/news/marvel-ultimate-universe-explained-reading-list-ultimate-spider-man/",
+        "accessed_at": "2026-12-19"
+      },
+      {
+        "id": "marvel-new-ultimate",
+        "title": "Marvel Comics — The New Ultimate Universe: Year 2",
+        "tier": "S",
+        "citation": "官方閱讀清單：新 Ultimate 宇宙、Maker、Spider-Man、Black Panther、X-Men。",
+        "url": "https://share.marvel.com/comics/discover/2480/the-new-ultimate-universe-year-2",
+        "accessed_at": "2026-12-19"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "note": "已依來源網頁核對；待使用者人工覆核。"
+    },
+    "characters": [
+      "Maker (Reed Richards)"
+    ]
+  },
+  {
+    "id": "rel-616-6160-ultimate-invasion",
+    "source_universe_id": "comics-earth-616",
+    "target_universe_id": "comics-earth-6160",
+    "type": "event",
+    "direction": "undirected",
+    "description": "《Ultimate Invasion》從漫畫主宇宙的 Illuminati 與 Maker 的衝突展開，並引出 Earth-6160 的歷史改變。",
+    "sources": [
+      {
+        "id": "comicbook-ultimate",
+        "title": "ComicBook.com — Marvel's New Ultimate Universe, Explained: Reading Guide",
+        "tier": "B",
+        "citation": "Cameron Bonomolo，2024；原 Ultimate、Secret Wars、Ultimate Invasion 及新系列介紹。",
+        "url": "https://comicbook.com/comics/news/marvel-ultimate-universe-explained-reading-list-ultimate-spider-man/",
+        "accessed_at": "2026-12-19"
+      },
+      {
+        "id": "comicbook-characters",
+        "title": "ComicBook.com — Who's Who in Marvel's New Ultimate Universe",
+        "tier": "B",
+        "citation": "Cameron Bonomolo，2024-01-09；Ultimate Invasion #1 中的 Earth-616 Illuminati 及新宇宙角色。",
+        "url": "https://comicbook.com/comics/news/marvel-ultimate-universe-characters-earth-6160-explained/",
+        "accessed_at": "2026-12-19"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "note": "已依來源網頁核對；待使用者人工覆核。"
+    },
+    "characters": [
+      "Maker (Reed Richards)",
+      "Mister Fantastic (Reed Richards)"
+    ]
+  },
+  {
+    "id": "rel-raimi-mcu-no-way-home",
+    "source_universe_id": "films-earth-96283",
+    "target_universe_id": "mcu-main",
+    "type": "character",
+    "direction": "directed",
+    "description": "《蜘蛛人：無家日》中，原山姆雷米三部曲的 Peter Parker 與反派跨越宇宙，與 MCU 的 Peter Parker 相遇。",
+    "sources": [
+      {
+        "id": "sony-spider-man",
+        "title": "Sony Pictures — Spider-Man (2002)",
+        "tier": "S",
+        "citation": "官方電影資料、導演、角色、三部曲及漫畫改編資訊。",
+        "url": "https://www.sonypictures.com/movies/spiderman",
+        "accessed_at": "2026-12-19"
+      },
+      {
+        "id": "sony-no-way-home",
+        "title": "Sony Pictures — Spider-Man: No Way Home (2021)",
+        "tier": "S",
+        "citation": "官方電影資料：MCU Peter Parker、跨宇宙角色及三個真人電影系列交會。",
+        "url": "https://www.sonypictures.com/movies/spidermannowayhome",
+        "accessed_at": "2026-12-19"
+      },
+      {
+        "id": "the-direct-raimi",
+        "title": "The Direct — Marvel Officially Debuts 15th Major Cinematic Spider-Man Universe",
+        "tier": "B",
+        "citation": "Sam Raimi's Spider-Man Universe (Earth-96283) 段落；三部曲及 No Way Home。",
+        "url": "https://thedirect.com/article/marvel-cinematic-spider-man-universes",
+        "accessed_at": "2026-12-19"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "note": "已依來源網頁核對；待使用者人工覆核。"
+    },
+    "characters": [
+      "Spider-Man (Peter Parker)",
+      "Green Goblin (Norman Osborn)",
+      "Doctor Octopus (Otto Octavius)"
+    ]
+  },
+  {
+    "id": "rel-616-raimi-adaptation",
+    "source_universe_id": "comics-earth-616",
+    "target_universe_id": "films-earth-96283",
+    "type": "adaptation",
+    "direction": "directed",
+    "description": "2002 年《蜘蛛人》以 Stan Lee、Steve Ditko 創作的漫威漫畫角色為改編基礎，並建立獨立電影連續性。",
+    "sources": [
+      {
+        "id": "sony-spider-man",
+        "title": "Sony Pictures — Spider-Man (2002)",
+        "tier": "S",
+        "citation": "官方電影資料、導演、角色、三部曲及漫畫改編資訊。",
+        "url": "https://www.sonypictures.com/movies/spiderman",
+        "accessed_at": "2026-12-19"
+      },
+      {
+        "id": "marvel-spider-man",
+        "title": "Marvel Comics — Start Here: Spider-Man",
+        "tier": "S",
+        "citation": "官方閱讀清單：The Amazing Spider-Man (1963) #1、Ultimate Spider-Man (2000) #1。",
+        "url": "https://share.marvel.com/comics/discover/1130/start-here-spider-man",
+        "accessed_at": "2026-12-19"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "note": "已依來源網頁核對；待使用者人工覆核。"
+    },
+    "characters": [
+      "Spider-Man (Peter Parker)"
+    ],
+    "note": "這是現實作品改編關係，不代表兩個宇宙在劇情中連通。"
+  }
+]
