@@ -172,5 +172,652 @@
       "Spider-Man (Peter Parker)"
     ],
     "note": "這是現實作品改編關係，不代表兩個宇宙在劇情中連通。"
+  },
+  {
+    "id": "rel-616-295-branch",
+    "source_universe_id": "comics-earth-616",
+    "target_universe_id": "comics-earth-295",
+    "type": "branch",
+    "direction": "directed",
+    "description": "Legion 回到過去改變歷史，導致天啟紀元的替代現實；這不是漫畫主宇宙的正常歷史。",
+    "sources": [
+      {
+        "id": "directory-295",
+        "title": "MarvelDirectory — Reality-295",
+        "tier": "A",
+        "url": "https://www.marveldirectory.com/reality.php?slug=reality-295",
+        "citation": "Legion 回到過去試圖殺死 Magneto，意外改變歷史；AoA 宇宙。",
+        "accessed_at": "2026-12-21"
+      },
+      {
+        "id": "marvel-x-timelines",
+        "title": "Marvel Comics — The X-Men’s Major Alternate Timelines",
+        "tier": "S",
+        "url": "https://share.marvel.com/comics/discover/2519/the-x-mens-major-alternate-timelines",
+        "citation": "官方閱讀清單：X-Men #141、X-Men: Alpha #1、House of M #1 及各替代時間線。",
+        "accessed_at": "2026-12-21"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "note": "依所列公開網頁核對關係；尚待人工覆核。"
+    }
+  },
+  {
+    "id": "rel-616-811-future",
+    "source_universe_id": "comics-earth-616",
+    "target_universe_id": "comics-earth-811",
+    "type": "branch",
+    "direction": "directed",
+    "description": "《未來昔日》描繪 X 戰警面對的替代未來，哨兵統治與主宇宙的發展形成對照。",
+    "sources": [
+      {
+        "id": "marvel-x-timelines",
+        "title": "Marvel Comics — The X-Men’s Major Alternate Timelines",
+        "tier": "S",
+        "url": "https://share.marvel.com/comics/discover/2519/the-x-mens-major-alternate-timelines",
+        "citation": "官方閱讀清單：X-Men #141、X-Men: Alpha #1、House of M #1 及各替代時間線。",
+        "accessed_at": "2026-12-21"
+      },
+      {
+        "id": "directory-811",
+        "title": "MarvelDirectory — Reality-811",
+        "tier": "A",
+        "url": "https://www.marveldirectory.com/reality.php?slug=reality-811",
+        "citation": "編號、哨兵統治的分歧未來及首次登場。",
+        "accessed_at": "2026-12-21"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "note": "依所列公開網頁核對關係；尚待人工覆核。"
+    }
+  },
+  {
+    "id": "rel-616-928-2099",
+    "source_universe_id": "comics-earth-616",
+    "target_universe_id": "comics-earth-928",
+    "type": "event",
+    "direction": "undirected",
+    "description": "1995 年《Spider-Man 2099 Meets Spider-Man》將主宇宙與原版 2099 蜘蛛人放進同一跨時空故事。",
+    "sources": [
+      {
+        "id": "cmro-2099-meets",
+        "title": "CMRO — Spider-Man 2099 Meets Spider-Man #1",
+        "tier": "A",
+        "url": "https://marvelreading.com/index.php/listing/spider-man-2099-meets-spider-man-1995-1",
+        "citation": "1995 跨宇宙期數；Earth-616、928、9500。",
+        "accessed_at": "2026-12-21"
+      },
+      {
+        "id": "cmro-928",
+        "title": "CMRO — Earth-928 Reading Order",
+        "tier": "A",
+        "url": "https://marvelreading.com/index.php/universe/earth-928",
+        "citation": "2099 世界、跨期作品與 Spider-Man 2099 Meets Spider-Man。",
+        "accessed_at": "2026-12-21"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "note": "依所列公開網頁核對關係；尚待人工覆核。"
+    }
+  },
+  {
+    "id": "rel-1610-2149-zombies",
+    "source_universe_id": "comics-earth-1610",
+    "target_universe_id": "comics-earth-2149",
+    "type": "event",
+    "direction": "undirected",
+    "description": "《Ultimate Fantastic Four #22》描繪原終極宇宙的驚奇四超人遭遇殭屍世界。",
+    "sources": [
+      {
+        "id": "marvel-cap-multiverse",
+        "title": "Marvel Comics — Captain Americas of the Multiverse",
+        "tier": "S",
+        "url": "https://share.marvel.com/comics/discover/2376/captain-americas-of-the-multiverse",
+        "citation": "Ultimate Fantastic Four #22：驚奇四超人前往殭屍世界。",
+        "accessed_at": "2026-12-21"
+      },
+      {
+        "id": "cmro-2149",
+        "title": "CMRO — Earth-2149 Reading Order",
+        "tier": "A",
+        "url": "https://marvelreading.com/index.php/universe/earth-2149",
+        "citation": "Marvel Zombies #1–5、Dead Days、Black Panther 等作品索引。",
+        "accessed_at": "2026-12-21"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "note": "依所列公開網頁核對關係；尚待人工覆核。"
+    }
+  },
+  {
+    "id": "rel-2149-616-headpool",
+    "source_universe_id": "comics-earth-2149",
+    "target_universe_id": "comics-earth-616",
+    "type": "character",
+    "direction": "directed",
+    "description": "來自殭屍世界的 Headpool 進入主流漫畫 Deadpool 的故事，後續出現在 Deadpool Corps。",
+    "sources": [
+      {
+        "id": "gcd-headpool",
+        "title": "Grand Comics Database — Headpool",
+        "tier": "A",
+        "url": "https://www.comics.org/character/58231/",
+        "citation": "Headpool 的 Earth-2149 起源及主宇宙、Deadpool Corps 出場紀錄。",
+        "accessed_at": "2026-12-21"
+      },
+      {
+        "id": "marvel-deadpool-variants",
+        "title": "Marvel Comics — Deadpool Variants of the Multiverse",
+        "tier": "S",
+        "url": "https://share.marvel.com/comics/discover/2444/deadpool-variants-of-the-multiverse",
+        "citation": "Deadpool: Merc with a Mouth #7 與 Marvel Zombies 3 #1 的跨宇宙故事。",
+        "accessed_at": "2026-12-21"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "note": "依所列公開網頁核對關係；尚待人工覆核。"
+    },
+    "characters": [
+      "Headpool"
+    ]
+  },
+  {
+    "id": "rel-807128-616-spiderverse",
+    "source_universe_id": "comics-earth-807128",
+    "target_universe_id": "comics-earth-616",
+    "type": "event",
+    "direction": "undirected",
+    "description": "《Amazing Spider-Man (2014) #12》出場索引同時列出荒土世界的 Ashley Barton 與主宇宙 Jessica Drew，屬蜘蛛宇宙事件的交會。",
+    "sources": [
+      {
+        "id": "cmro-asm12",
+        "title": "CMRO — Amazing Spider-Man (2014) #12",
+        "tier": "A",
+        "url": "https://marvelreading.com/index.php/listing/amazing-spider-man-2014-12",
+        "citation": "Spider-Verse；Earth-138、833、65、807128、616、928 等角色出場。",
+        "accessed_at": "2026-12-21"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "note": "依所列公開網頁核對關係；尚待人工覆核。"
+    }
+  },
+  {
+    "id": "rel-616-58163-house-of-m",
+    "source_universe_id": "comics-earth-616",
+    "target_universe_id": "comics-earth-58163",
+    "type": "branch",
+    "direction": "directed",
+    "description": "2005 年 House of M 事件中 Wanda 改寫原有現實，形成由變種人主導的世界。",
+    "sources": [
+      {
+        "id": "marvel-previews-house-m",
+        "title": "Marvel Previews — June 2022",
+        "tier": "S",
+        "url": "https://media.dcbservice.com/downloads/Marvel%20Previews%2006-2022.pdf#page=66",
+        "citation": "Marvel 出版目錄：Wanda 改寫現實，Magneto 成為統治者，變種人居主導地位。",
+        "accessed_at": "2026-12-21"
+      },
+      {
+        "id": "marvel-x-timelines",
+        "title": "Marvel Comics — The X-Men’s Major Alternate Timelines",
+        "tier": "S",
+        "url": "https://share.marvel.com/comics/discover/2519/the-x-mens-major-alternate-timelines",
+        "citation": "官方閱讀清單：X-Men #141、X-Men: Alpha #1、House of M #1 及各替代時間線。",
+        "accessed_at": "2026-12-21"
+      },
+      {
+        "id": "cmro-house-m",
+        "title": "CMRO — House of M: Avengers #1",
+        "tier": "A",
+        "url": "https://marvelreading.com/index.php/listing/house-of-m-avengers-2008-1",
+        "citation": "Earth-58163；Hawkeye、Iron Fist、Luke Cage 等角色。",
+        "accessed_at": "2026-12-21"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "note": "依所列公開網頁核對關係；尚待人工覆核。"
+    },
+    "characters": [
+      "Scarlet Witch"
+    ]
+  },
+  {
+    "id": "rel-65-616-gwen",
+    "source_universe_id": "comics-earth-65",
+    "target_universe_id": "comics-earth-616",
+    "type": "character",
+    "direction": "directed",
+    "description": "《Ghost-Spider (2019) #1》明確描寫 Gwen 往返 Earth-65 與 Earth-616，在主宇宙求學並行俠仗義。",
+    "sources": [
+      {
+        "id": "marvel-gwen",
+        "title": "Marvel Comics — Ghost-Spider",
+        "tier": "S",
+        "url": "https://share.marvel.com/comics/discover/1029/ghost-spider",
+        "citation": "Earth-65、Gwen Stacy、Spider-Verse、Web Warriors #1；Ghost-Spider #1 往返 Earth-616。",
+        "accessed_at": "2026-12-21"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "note": "依所列公開網頁核對關係；尚待人工覆核。"
+    },
+    "characters": [
+      "Ghost-Spider"
+    ]
+  },
+  {
+    "id": "rel-65-90214-web-warriors",
+    "source_universe_id": "comics-earth-65",
+    "target_universe_id": "comics-earth-90214",
+    "type": "event",
+    "direction": "undirected",
+    "description": "Gwen 與 Spider-Man Noir 在《Web Warriors #1》及後續連載共同出場，屬跨宇宙蜘蛛英雄團隊。",
+    "sources": [
+      {
+        "id": "marvel-gwen",
+        "title": "Marvel Comics — Ghost-Spider",
+        "tier": "S",
+        "url": "https://share.marvel.com/comics/discover/1029/ghost-spider",
+        "citation": "Earth-65、Gwen Stacy、Spider-Verse、Web Warriors #1；Ghost-Spider #1 往返 Earth-616。",
+        "accessed_at": "2026-12-21"
+      },
+      {
+        "id": "gcd-web-1",
+        "title": "Grand Comics Database — Web Warriors #1",
+        "tier": "A",
+        "url": "https://www.comics.org/issue/1493153/",
+        "citation": "五位跨宇宙蜘蛛英雄角色及編號。",
+        "accessed_at": "2026-12-21"
+      },
+      {
+        "id": "cmro-web-10",
+        "title": "CMRO — Web Warriors #10",
+        "tier": "A",
+        "url": "https://marvelreading.com/index.php/listing/web-warriors-2016-10",
+        "citation": "Earth-8311、50101、90214、833、65 角色跨期索引。",
+        "accessed_at": "2026-12-21"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "note": "依所列公開網頁核對關係；尚待人工覆核。"
+    }
+  },
+  {
+    "id": "rel-65-8311-web-warriors",
+    "source_universe_id": "comics-earth-65",
+    "target_universe_id": "comics-earth-8311",
+    "type": "event",
+    "direction": "undirected",
+    "description": "Gwen 與 Spider-Ham 在《Web Warriors #1》及後續連載共同出場，屬跨宇宙蜘蛛英雄團隊。",
+    "sources": [
+      {
+        "id": "marvel-gwen",
+        "title": "Marvel Comics — Ghost-Spider",
+        "tier": "S",
+        "url": "https://share.marvel.com/comics/discover/1029/ghost-spider",
+        "citation": "Earth-65、Gwen Stacy、Spider-Verse、Web Warriors #1；Ghost-Spider #1 往返 Earth-616。",
+        "accessed_at": "2026-12-21"
+      },
+      {
+        "id": "gcd-web-1",
+        "title": "Grand Comics Database — Web Warriors #1",
+        "tier": "A",
+        "url": "https://www.comics.org/issue/1493153/",
+        "citation": "五位跨宇宙蜘蛛英雄角色及編號。",
+        "accessed_at": "2026-12-21"
+      },
+      {
+        "id": "cmro-web-10",
+        "title": "CMRO — Web Warriors #10",
+        "tier": "A",
+        "url": "https://marvelreading.com/index.php/listing/web-warriors-2016-10",
+        "citation": "Earth-8311、50101、90214、833、65 角色跨期索引。",
+        "accessed_at": "2026-12-21"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "note": "依所列公開網頁核對關係；尚待人工覆核。"
+    }
+  },
+  {
+    "id": "rel-65-50101-web-warriors",
+    "source_universe_id": "comics-earth-65",
+    "target_universe_id": "comics-earth-50101",
+    "type": "event",
+    "direction": "undirected",
+    "description": "Gwen 與 Spider-Man India 在《Web Warriors #1》及後續連載共同出場，屬跨宇宙蜘蛛英雄團隊。",
+    "sources": [
+      {
+        "id": "marvel-gwen",
+        "title": "Marvel Comics — Ghost-Spider",
+        "tier": "S",
+        "url": "https://share.marvel.com/comics/discover/1029/ghost-spider",
+        "citation": "Earth-65、Gwen Stacy、Spider-Verse、Web Warriors #1；Ghost-Spider #1 往返 Earth-616。",
+        "accessed_at": "2026-12-21"
+      },
+      {
+        "id": "gcd-web-1",
+        "title": "Grand Comics Database — Web Warriors #1",
+        "tier": "A",
+        "url": "https://www.comics.org/issue/1493153/",
+        "citation": "五位跨宇宙蜘蛛英雄角色及編號。",
+        "accessed_at": "2026-12-21"
+      },
+      {
+        "id": "cmro-web-10",
+        "title": "CMRO — Web Warriors #10",
+        "tier": "A",
+        "url": "https://marvelreading.com/index.php/listing/web-warriors-2016-10",
+        "citation": "Earth-8311、50101、90214、833、65 角色跨期索引。",
+        "accessed_at": "2026-12-21"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "note": "依所列公開網頁核對關係；尚待人工覆核。"
+    }
+  },
+  {
+    "id": "rel-65-833-web-warriors",
+    "source_universe_id": "comics-earth-65",
+    "target_universe_id": "comics-earth-833",
+    "type": "event",
+    "direction": "undirected",
+    "description": "Gwen 與 Spider-UK 在《Web Warriors #1》及後續連載共同出場，屬跨宇宙蜘蛛英雄團隊。",
+    "sources": [
+      {
+        "id": "marvel-gwen",
+        "title": "Marvel Comics — Ghost-Spider",
+        "tier": "S",
+        "url": "https://share.marvel.com/comics/discover/1029/ghost-spider",
+        "citation": "Earth-65、Gwen Stacy、Spider-Verse、Web Warriors #1；Ghost-Spider #1 往返 Earth-616。",
+        "accessed_at": "2026-12-21"
+      },
+      {
+        "id": "gcd-web-1",
+        "title": "Grand Comics Database — Web Warriors #1",
+        "tier": "A",
+        "url": "https://www.comics.org/issue/1493153/",
+        "citation": "五位跨宇宙蜘蛛英雄角色及編號。",
+        "accessed_at": "2026-12-21"
+      },
+      {
+        "id": "cmro-web-10",
+        "title": "CMRO — Web Warriors #10",
+        "tier": "A",
+        "url": "https://marvelreading.com/index.php/listing/web-warriors-2016-10",
+        "citation": "Earth-8311、50101、90214、833、65 角色跨期索引。",
+        "accessed_at": "2026-12-21"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "note": "依所列公開網頁核對關係；尚待人工覆核。"
+    }
+  },
+  {
+    "id": "rel-616-138-spiderverse",
+    "source_universe_id": "comics-earth-616",
+    "target_universe_id": "comics-earth-138",
+    "type": "event",
+    "direction": "undirected",
+    "description": "《Amazing Spider-Man (2014) #12》索引列出主宇宙 Jessica Drew 與 Earth-138 Spider-Punk，兩者參與 Spider-Verse。",
+    "sources": [
+      {
+        "id": "cmro-asm12",
+        "title": "CMRO — Amazing Spider-Man (2014) #12",
+        "tier": "A",
+        "url": "https://marvelreading.com/index.php/listing/amazing-spider-man-2014-12",
+        "citation": "Spider-Verse；Earth-138、833、65、807128、616、928 等角色出場。",
+        "accessed_at": "2026-12-21"
+      },
+      {
+        "id": "prh-punk",
+        "title": "PRH Comics Retail — Spider-Punk: Battle of the Banned",
+        "tier": "B",
+        "url": "https://prhcomics.com/book/?isbn=9781302934620",
+        "citation": "Hobie Brown、Earth-138、Spider-Punk #1–5。",
+        "accessed_at": "2026-12-21"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "note": "依所列公開網頁核對關係；尚待人工覆核。"
+    }
+  },
+  {
+    "id": "rel-982-616-web-warriors",
+    "source_universe_id": "comics-earth-982",
+    "target_universe_id": "comics-earth-616",
+    "type": "event",
+    "direction": "undirected",
+    "description": "《Web Warriors #6》同時收錄 MC2 的 May Parker 與 Earth-616 的 Spider-Girl，使兩個漫畫連續性在跨宇宙作品中交會。",
+    "sources": [
+      {
+        "id": "cmro-web-6",
+        "title": "CMRO — Web Warriors #6",
+        "tier": "A",
+        "url": "https://marvelreading.com/index.php/listing/web-warriors-2016-6",
+        "citation": "Earth-616 Spider-Girl、Earth-982 May Parker、Earth-8311、50101 等角色。",
+        "accessed_at": "2026-12-21"
+      },
+      {
+        "id": "gcd-may",
+        "title": "Grand Comics Database — Spider-Girl",
+        "tier": "A",
+        "url": "https://www.comics.org/character/6254/",
+        "citation": "Mayday Parker 為 Peter 與 Mary Jane 之女，MC2 Earth-982；起源及後續故事。",
+        "accessed_at": "2026-12-21"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "note": "依所列公開網頁核對關係；尚待人工覆核。"
+    }
+  },
+  {
+    "id": "rel-1048-616-spider-geddon",
+    "source_universe_id": "games-earth-1048",
+    "target_universe_id": "comics-earth-616",
+    "type": "event",
+    "direction": "undirected",
+    "description": "《Spider-Geddon #0》收錄遊戲世界的蜘蛛人與漫畫 Earth-616 的 Superior Spider-Man，共同參與漫畫跨宇宙故事。",
+    "sources": [
+      {
+        "id": "cmro-1048",
+        "title": "CMRO — Spider-Geddon #0",
+        "tier": "A",
+        "url": "https://marvelreading.com/index.php/listing/spider-geddon-2018-0-a-story",
+        "citation": "Earth-1048 的 Peter、Miles 與 Earth-616 Superior Spider-Man。",
+        "accessed_at": "2026-12-21"
+      },
+      {
+        "id": "ps-spider2",
+        "title": "PlayStation — Marvel’s Spider-Man 2",
+        "tier": "S",
+        "url": "https://www.playstation.com/zh-hant-tw/games/marvels-spider-man-2/",
+        "citation": "三部 Insomniac 遊戲的連續性及角色。",
+        "accessed_at": "2026-12-21"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "note": "依所列公開網頁核對關係；尚待人工覆核。"
+    }
+  },
+  {
+    "id": "rel-120703-mcu-nwh",
+    "source_universe_id": "films-earth-120703",
+    "target_universe_id": "mcu-main",
+    "type": "character",
+    "direction": "directed",
+    "description": "《無家日》中驚奇再起系列的人物跨至 MCU，Electro 與 Lizard 等反派在 Sony 官方電影資料中列出。",
+    "sources": [
+      {
+        "id": "sony-amazing",
+        "title": "Sony Pictures — The Amazing Spider-Man",
+        "tier": "S",
+        "url": "https://www.sonypictures.com/movies/theamazingspiderman",
+        "citation": "2012 電影、Andrew Garfield、Gwen Stacy、Lizard；與 Raimi 系列不同連續性。",
+        "accessed_at": "2026-12-21"
+      },
+      {
+        "id": "sony-amazing2",
+        "title": "Sony Pictures — The Amazing Spider-Man 2",
+        "tier": "S",
+        "url": "https://www.sonypictures.com/movies/theamazingspiderman2",
+        "citation": "2014 續集角色、Electro、改編自 Lee 與 Ditko 漫畫。",
+        "accessed_at": "2026-12-21"
+      },
+      {
+        "id": "sony-nwh",
+        "title": "Sony Pictures — Spider-Man: No Way Home",
+        "tier": "S",
+        "url": "https://www.sonypictures.com/movies/spidermannowayhome",
+        "citation": "三個真人電影系列交會及 Electro、Lizard 等反派。",
+        "accessed_at": "2026-12-21"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "note": "依所列公開網頁核對關係；尚待人工覆核。"
+    }
+  },
+  {
+    "id": "rel-120703-raimi-nwh",
+    "source_universe_id": "films-earth-120703",
+    "target_universe_id": "films-earth-96283",
+    "type": "event",
+    "direction": "undirected",
+    "description": "《無家日》讓三個真人蜘蛛人電影系列的角色交會；這兩個系列原本是各自獨立的電影連續性。",
+    "sources": [
+      {
+        "id": "sony-amazing",
+        "title": "Sony Pictures — The Amazing Spider-Man",
+        "tier": "S",
+        "url": "https://www.sonypictures.com/movies/theamazingspiderman",
+        "citation": "2012 電影、Andrew Garfield、Gwen Stacy、Lizard；與 Raimi 系列不同連續性。",
+        "accessed_at": "2026-12-21"
+      },
+      {
+        "id": "sony-nwh",
+        "title": "Sony Pictures — Spider-Man: No Way Home",
+        "tier": "S",
+        "url": "https://www.sonypictures.com/movies/spidermannowayhome",
+        "citation": "三個真人電影系列交會及 Electro、Lizard 等反派。",
+        "accessed_at": "2026-12-21"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "note": "依所列公開網頁核對關係；尚待人工覆核。"
+    }
+  },
+  {
+    "id": "rel-10005-mcu-deadpool",
+    "source_universe_id": "films-earth-10005",
+    "target_universe_id": "mcu-main",
+    "type": "character",
+    "direction": "directed",
+    "description": "《死侍與金鋼狼》開場 Wade 到 MCU Earth-616 嘗試加入復仇者聯盟，兩個原本分開的電影世界因此直接發生連結。",
+    "sources": [
+      {
+        "id": "gamesradar-deadpool",
+        "title": "GamesRadar+ — Is Deadpool and Wolverine part of the MCU?",
+        "tier": "B",
+        "url": "https://www.gamesradar.com/entertainment/marvel-movies/is-deadpool-and-wolverine-part-of-the-mcu/",
+        "citation": "Fox Deadpool 系列與 MCU 的區別，Wade 到 Earth-616 應徵 Avengers。",
+        "accessed_at": "2026-12-21"
+      },
+      {
+        "id": "tgv-xmen",
+        "title": "TGV Cinemas — How to Watch X-Men Movies in Order",
+        "tier": "B",
+        "url": "https://www.tgv.com.my/fun/blog/x-men-movies-in-order/",
+        "citation": "Deadpool 所屬 Earth-10005、TVA、Logan 的命運與 Fox 連續性。",
+        "accessed_at": "2026-12-21"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "note": "依所列公開網頁核對關係；尚待人工覆核。"
+    },
+    "characters": [
+      "Deadpool"
+    ]
+  },
+  {
+    "id": "rel-688-mcu-venom",
+    "source_universe_id": "films-earth-688",
+    "target_universe_id": "mcu-main",
+    "type": "character",
+    "direction": "directed",
+    "description": "Eddie Brock 在《無家日》片尾出現在 MCU 並消失；兩個真人電影連續性在跨宇宙事件中短暫交會。",
+    "sources": [
+      {
+        "id": "cb-venom",
+        "title": "ComicBook.com — Spider-Man: No Way Home Writer Reveals Venom Deleted Scenes",
+        "tier": "B",
+        "url": "https://comicbook.com/movies/news/spider-man-no-way-home-venom-cut-deleted-scenes-alternate-writer/",
+        "citation": "No Way Home 片尾 Eddie Brock 從 MCU 消失；訪談編劇。",
+        "accessed_at": "2026-12-21"
+      },
+      {
+        "id": "direct-venom",
+        "title": "The Direct — Marvel Officially Debuts 15th Major Cinematic Spider-Man Universe",
+        "tier": "B",
+        "url": "https://thedirect.com/article/marvel-cinematic-spider-man-universes",
+        "citation": "Earth-688 用法；Venom 三部曲及 Sony 電影系列。",
+        "accessed_at": "2026-12-21"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "note": "依所列公開網頁核對關係；尚待人工覆核。"
+    },
+    "characters": [
+      "Venom (Eddie Brock)"
+    ]
+  },
+  {
+    "id": "rel-mcu-838-strange",
+    "source_universe_id": "mcu-main",
+    "target_universe_id": "mcu-earth-838",
+    "type": "event",
+    "direction": "undirected",
+    "description": "《奇異博士2：失控多重宇宙》中 America Chavez 與奇異博士抵達 838 世界，遇到該世界的 Illuminati。",
+    "sources": [
+      {
+        "id": "time-838",
+        "title": "TIME — What Doctor Strange in the Multiverse of Madness Can Tell Us About the Future of the MCU",
+        "tier": "B",
+        "url": "https://time.com/6174219/doctor-strange-2-mcu-future/",
+        "citation": "Christine Palmer 的 838／616 編號、America Chavez 跨宇宙與 Illuminati。",
+        "accessed_at": "2026-12-21"
+      },
+      {
+        "id": "lat-838",
+        "title": "Los Angeles Times — How the Doctor Strange Illuminati death scene came to life",
+        "tier": "B",
+        "url": "https://www.latimes.com/entertainment-arts/movies/story/2022-05-16/doctor-strange-illuminati-explainer-sam-raimi-michael-waldron",
+        "citation": "導演及編劇訪談；Earth-838 Illuminati 成員。",
+        "accessed_at": "2026-12-21"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "note": "依所列公開網頁核對關係；尚待人工覆核。"
+    }
   }
 ]
