@@ -28,7 +28,7 @@ function home(data){
  if(!list.length)featured.append(state('尚未收錄宇宙','請先新增已查核資料。'));
 }
 function about(data){
- document.querySelector('#about-stats').textContent='目前已收錄 '+data.universes.length+' 個宇宙與 '+data.relationships.length+' 項關聯，初版目標 50 筆。';
+ document.querySelector('#about-stats').textContent='目前已收錄 '+data.universes.length+' 個宇宙與 '+data.relationships.length+' 項關聯；優先收錄重複登場與關聯重要的宇宙。';
 
 }
 initLinks();
