@@ -2,16 +2,16 @@
 
 漫威多元宇宙知識導覽平台｜MVP 1.0
 
-**目前階段：核心網站開發版，待瀏覽器驗收。** 四頁、搜尋、分類、詳細頁、關聯等已實作；程式邏輯及資料驗證通過。正式資料庫為 5 筆宇宙、5 筆關聯（已依公開網頁查核；待人工覆核）；尚未公開部署、錄製 Demo 或完成瀏覽器測試。詳見 TEST-REPORT.md。
+**目前階段：資料擴充版（23 筆宇宙、25 項關聯）。** 首批已公開部署並通過核心瀏覽器測試；擴充版已完成網頁資料查核與待人工覆核，尚未上傳新版或錄製 Demo。詳見 TEST-REPORT.md。
 
 ## 目標
-以繁體中文呈現漫威漫畫、MCU 真人影視、其他漫威真人電影、遊戲宇宙，透過可點擊關聯卡片及說明讓入門者理解不同宇宙。初版目標 50 筆、最低 30 筆可查證資料，排除動畫與 What If...?。
+以繁體中文呈現漫威漫畫、MCU 真人影視、其他漫威真人電影、遊戲宇宙，透過可點擊關聯卡片及說明讓入門者理解不同宇宙。優先收錄重複登場與關聯重要的宇宙，不硬性湊滿 50 筆，排除動畫與 What If...? 系列。
 
 ## 開發入口
 - SPEC.md：八項 Grill 決策、功能規格、驗收標準及繳交要求。
 - AGENTS.md：AI 與人工維護規範。
 - data/schema.json：JSON Schema Draft 2020-12 資料契約。
-- data/universes.json、data/relationships.json：正式資料陣列，首批 5 筆宇宙及 5 筆關聯。詳見 DATA-REVIEW.md。
+- data/universes.json、data/relationships.json：正式資料陣列，目前 23 筆宇宙及 25 筆關聯。詳見 DATA-REVIEW.md。
 
 ## 專案結構
 四個 HTML 頁面、css/、js/、data/、assets/images/、assets/icons/、tests/。CSS、JS 與測試已實作，空素材資料夾使用 .gitkeep 保留。
@@ -32,7 +32,7 @@ Windows 也可使用 `py -m http.server 8000`。開啟 http://localhost:8000/ �
 6. 依 TEST-REPORT.md 執行程式測試，再執行 SPEC.md 的瀏覽器驗收並記錄實際結果。
 
 ## 部署計畫
-完成核心功能後，將本專案根目錄內所有檔案上傳至 GitHub Repository，於 Settings → Pages 選擇對應分支與根目錄發布（實際介面依當時 GitHub 設定）。部署後驗證公開網站、來源連結及頁面跳轉，再填入首頁 Repo 與三分鐘內 YouTube Demo 的真實連結。現在沒有公開網站或影片。
+完成核心功能後，將本專案根目錄內所有檔案上傳至 GitHub Repository，於 Settings → Pages 選擇對應分支與根目錄發布（實際介面依當時 GitHub 設定）。部署後驗證公開網站、來源連結及頁面跳轉，再填入首頁 Repo 與三分鐘內 YouTube Demo 的真實連結。首批公開站：https://113203055-star.github.io/marvel-multiverse-navigator/ ；Repo：https://github.com/113203055-star/marvel-multiverse-navigator 。新版需上傳後再驗收；影片尚未上傳。
 
 ## 聲明
 非官方、課程用途的漫威知識導覽專案。原創介面不代表獲 Marvel 授權；作品名稱及相關商標屬各權利人。資料依據可追溯來源重新整理；不使用未確認權限的圖片。
